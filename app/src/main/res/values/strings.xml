@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BlockBlast ESP</string>
+    <string name="notif_channel_name">Layanan Overlay ESP</string>
+    <string name="notif_title">BlockBlast ESP Aktif</string>
+    <string name="notif_desc">Overlay garis panduan sedang berjalan.</string>
+    <string name="quick_guide">1. Aktifkan Izin Overlay, lalu tekan Mulai ESP Overlay.\n2. Buka Block Blast di HP.\n3. Tekan tombol KAL di panel melayang, pas-kan kotak cyan ke papan 8×8 dan kotak kuning ke area 3 balok bawah, lalu SIMPAN.\n4. Tekan SCAN (atau biarkan AUTO menyala). Garis cyan (1), pink (2), dan kuning (3) muncul tembus sentuhan.\n5. Jika ada 1 balok kurang pas terbaca, ketuk ikon balok kecil di panel melayang untuk menggantinya cepat.</string>
+</resources>
